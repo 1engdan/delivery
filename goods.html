@@ -3,7 +3,8 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="./css/style.css">
+        <script src="./scripts/index.js" defer></script>
         <title>Delivery food</title>
     </head>
     <body>
@@ -19,7 +20,7 @@
                                 <img src="./images/icons/user.svg" alt="user">
                                 Войти
                             </button>
-                            <button class="btn btn-outline">
+                            <button class="btn btn-outline" id="cart-button">
                                 <img src="./images/icons/shopping-cart.svg" alt="shopping-cart">
                                 Корзина
                             </button>
@@ -31,7 +32,7 @@
             <main class="main">
                 <section class="products">
                     <div class="container">
-                        <div class="products-wrapper">
+                        <div class="products-wrapper" id="product-container">
                             <div class="products-card">
                                 <div class="products-card-image">
                                     <img src="./images/goods/food-1.jpg" alt="food">
